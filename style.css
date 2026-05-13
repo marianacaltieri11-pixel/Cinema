@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.titulo{
+    display: inline-block;
+    border-bottom: 5px solid palevioletred;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+#mk2{
+    background-image: url("https://static.wikia.nocookie.net/dublagem/images/5/5a/Para_todos_os_garotos_que_ja_amei_poster.jpg/revision/latest/scale-to-width-down/350?cb=20210217000627&path-prefix=pt-br");
+}
+
+.filme{
+    width: 150px;
+    height: 200px;
+    background-size: cover;
+    border: 3px solid;
+    border-color: palevioletred;
+    border-radius: 5%;
+}
+
+.cartaz{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 160px;
+}
+
+.informacao{
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+    align-items: center;
+    text-align: end;
+}
+
+.title h5{
+    font-size: 6px;
+}
+
+.title p{
+    font-size: 13px;
+}
+
+.cla12{
+    background-color: yellow;
+    color: black;
+}
+
+.classificacao{
+     width: 30px;
+    height: 30px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+
+button{
+    background-color: rgb(237, 165, 204);
+    color: rgb(229, 99, 168);
+    height: 50px;
+    border-color: transparent;
+    border-radius: 10px;
+}
+
+button:active{
+    transform: scale(0.98);
+}
+
+button:hover{
+    cursor: pointer;
+    background-color: rgb(179, 54, 120);
+    scale: 1.1;
+}
